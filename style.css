@@ -1,0 +1,406 @@
+/* ===== Color Palette (Pink Background Theme) ===== */
+:root {
+    --bg-main: #ffe4f1;          /* Background utama: Soft Pink */
+    --bg-card: #fff7fb;          /* Kartu / blok kode: Pink sangat muda */
+    --bg-nav: rgba(255, 228, 241, 0.9);
+    --border-color: #f3b6d4;     /* Border pink lembut */
+    --text-main: #3b1d2e;        /* Teks utama: Plum gelap (kontras & mudah dibaca) */
+    --text-muted: #6e475d;       /* Teks sekunder */
+    --accent-cyan: #d63384;      /* Aksen utama: Hot Pink / Magenta */
+    --accent-green: #b5176a;     /* Terminal / tag: Berry Pink */
+    --accent-purple: #9d2463;    /* Subtitle / key: Rose Plum */
+    --accent-orange: #c93b7b;    /* String: Deep Rose */
+}
+
+/* ===== Reset & Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+code, pre, .terminal-tag, .logo, .code-accent, .file-name, .project-meta, .timeline-date {
+    font-family: 'Fira Code', monospace;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: var(--bg-nav);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    z-index: 100;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo {
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.logo span {
+    color: var(--accent-cyan);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-cyan);
+}
+
+/* ===== Hero / Profile Section ===== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    padding: 80px 0 60px;
+    min-height: 75vh;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.terminal-tag {
+    color: var(--accent-green);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: var(--accent-cyan);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--accent-purple);
+    font-family: 'Fira Code', monospace;
+    margin-bottom: 18px;
+}
+
+.hero-desc {
+    color: var(--text-muted);
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--accent-cyan);
+    color: #fff;
+    border: 1px solid var(--accent-cyan);
+}
+
+.btn-primary:hover {
+    background-color: #b8256e;
+    border-color: #b8256e;
+}
+
+.btn-secondary {
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+    border-color: var(--accent-cyan);
+    color: var(--accent-cyan);
+}
+
+.hero-image .image-frame {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, #ff79c6, #d63384);
+    box-shadow: 0 10px 28px rgba(214, 51, 132, 0.22);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: var(--bg-card);
+    display: block;
+}
+
+/* ===== Section Umum ===== */
+.section {
+    padding: 64px 0;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    color: var(--text-main);
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title::after {
+    content: "";
+    height: 1px;
+    background-color: var(--border-color);
+    flex: 1;
+    margin-left: 12px;
+}
+
+.code-accent {
+    color: var(--accent-green);
+    font-size: 1.2rem;
+}
+
+/* ===== About Me (Code Card) ===== */
+.code-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.code-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background-color: #ffd6ea;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.dot.red { background-color: #ff5f56; }
+.dot.yellow { background-color: #ffbd2e; }
+.dot.green { background-color: #27c93f; }
+
+.file-name {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin-left: 8px;
+}
+
+.code-body {
+    padding: 20px 24px;
+    overflow-x: auto;
+    font-size: 0.92rem;
+}
+
+.key { color: var(--accent-purple); }
+.string { color: var(--accent-orange); }
+
+/* ===== Skills Grid ===== */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 22px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skill-card:hover {
+    border-color: var(--accent-cyan);
+    transform: translateY(-3px);
+}
+
+.skill-card h3 {
+    color: var(--text-main);
+    font-size: 1.05rem;
+    margin-bottom: 14px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    background-color: #ffe3f0;
+    color: var(--accent-cyan);
+    border: 1px solid #f4a8cc;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+/* ===== Projects Grid ===== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+    border-color: var(--accent-cyan);
+    transform: translateY(-3px);
+}
+
+.project-meta {
+    color: var(--accent-green);
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+}
+
+.project-card h3 {
+    color: var(--text-main);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    margin-bottom: 18px;
+}
+
+/* ===== Experience Timeline ===== */
+.timeline {
+    border-left: 2px solid var(--border-color);
+    padding-left: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -31px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    background-color: var(--accent-cyan);
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px var(--bg-main);
+}
+
+.timeline-date {
+    color: var(--accent-green);
+    font-size: 0.82rem;
+}
+
+.timeline-content h3 {
+    color: var(--text-main);
+    font-size: 1.1rem;
+    margin-top: 4px;
+}
+
+.timeline-org {
+    color: var(--accent-purple);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.timeline-content p:last-child {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+/* ===== Contact & Footer ===== */
+.contact-section {
+    text-align: center;
+}
+
+.contact-section .section-title::after {
+    display: none;
+}
+
+.contact-section .section-title {
+    justify-content: center;
+}
+
+.contact-desc {
+    color: var(--text-muted);
+    max-width: 560px;
+    margin: 0 auto 24px;
+}
+
+.contact-links {
+    display: flex;
