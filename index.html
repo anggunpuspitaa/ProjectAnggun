@@ -3,19 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anggun Puspita — Portfolio</title>
+    <title>Anggun Puspita — UI/UX Designer</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- Navbar -->
     <header class="navbar">
         <div class="container nav-content">
-            <a href="#profile" class="logo"><span>&lt;</span>Anggun.dev<span>/&gt;</span></a>
-            <nav>
+            <a href="#profile" class="logo">Anggun Puspita</a>
+            <nav aria-label="Navigasi utama">
                 <ul class="nav-links">
                     <li><a href="#about">About</a></li>
                     <li><a href="#skills">Skills</a></li>
@@ -28,18 +27,31 @@
     </header>
 
     <main class="container">
-        <!-- 1. Profile / Hero Section -->
-        <section id="profile" class="hero">
+        <!-- 1. Hero / Profile -->
+        <section id="profile" class="hero section active-section">
             <div class="hero-text">
-                <p class="terminal-tag">$ whoami</p>
                 <h1>Halo, saya <span class="highlight">Anggun Puspita</span></h1>
-                <p class="subtitle">Computer Science Student &amp; UI/UX Designer</p>
+                <p class="subtitle">UI/UX Designer</p>
                 <p class="hero-desc">
-                    Mahasiswa Ilmu Komputer Universitas PGRI Wiranegara yang tertarik pada perancangan UI/UX, pengembangan web, dan eksplorasi AI Engineering.
+                    Mahasiswa Ilmu Komputer Universitas PGRI Wiranegara yang berfokus pada perancangan antarmuka dan pengalaman pengguna (UI/UX) yang rapi, jelas, dan mudah digunakan.
                 </p>
                 <div class="hero-buttons">
                     <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
-                    <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+                    <a href="#contact" class="btn btn-secondary">Kontak</a>
+                </div>
+                <div class="hero-metrics">
+                    <div class="metric">
+                        <strong>Kaliber</strong>
+                        <span>Kalkulasi Kelayakan Ekstensi Beasiswa Cerdas</span>
+                    </div>
+                    <div class="metric">
+                        <strong>Java &amp; Python</strong>
+                        <span>Bahasa Pemrograman</span>
+                    </div>
+                    <div class="metric">
+                        <strong>Figma</strong>
+                        <span>UI/UX &amp; Prototyping</span>
+                    </div>
                 </div>
             </div>
             <div class="hero-image">
@@ -49,19 +61,181 @@
             </div>
         </section>
 
-        <!-- 2. About Me Section -->
+        <!-- 2. About Me -->
         <section id="about" class="section">
-            <h2 class="section-title"><span class="code-accent">01.</span> Tentang Saya</h2>
-            <div class="code-card">
-                <div class="code-header">
-                    <span class="dot red"></span>
-                    <span class="dot yellow"></span>
-                    <span class="dot green"></span>
-                    <span class="file-name">anggun_puspita.json</span>
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <p>
+                        Saya adalah mahasiswa Ilmu Komputer Universitas PGRI Wiranegara yang lebih banyak berfokus sebagai UI/UX Designer. Saya senang menyusun tampilan dan alur aplikasi yang nyaman dipakai, mulai dari riset kebutuhan pengguna, wireframe, sampai prototipe di Figma.
+                    </p>
+                    <p>
+                        Di luar perancangan desain, saya menjabat sebagai Bendahara HIMASTER periode 2026–2027. Pengalaman ini melatih saya mencatat pemasukan dan pengeluaran serta menyusun laporan pertanggungjawaban keuangan untuk kebutuhan organisasi.
+                    </p>
                 </div>
-                <div class="code-body">
-                    <pre><code>{
-  <span class="key">"nama"</span>: <span class="string">"Anggun Puspita"</span>,
-  <span class="key">"kampus"</span>: <span class="string">"Universitas PGRI Wiranegara"</span>,
-  <span class="key">"prodi"</span>: <span class="string">"Ilmu Komputer"</span>,
-  <span class
+                <aside class="about-profile-card">
+                    <div class="about-photo-frame">
+                        <img src="foto-profil.jpeg" alt="Foto Profil Anggun Puspita">
+                    </div>
+                    <h3>Anggun Puspita</h3>
+                    <p class="about-role">UI/UX Designer</p>
+                    <p class="about-campus">Ilmu Komputer · Universitas PGRI Wiranegara</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 3. Skills -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Keahlian</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>UI/UX Design</h3>
+                    <p>Merancang tata letak, alur pengguna, komponen antarmuka, dan prototipe interaktif.</p>
+                    <div class="tags">
+                        <span>Figma</span>
+                        <span>Wireframing</span>
+                        <span>User Flow</span>
+                        <span>Prototyping</span>
+                        <span>Usability Testing</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <p>Menulis logika program, struktur data dasar, dan skrip pendukung sesuai kebutuhan tugas.</p>
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Kolaborasi &amp; Dokumentasi</h3>
+                    <p>Berkomunikasi dengan anggota tim, menyelaraskan kebutuhan, dan menyusun laporan yang jelas.</p>
+                    <div class="tags">
+                        <span>Komunikasi Tim</span>
+                        <span>Penyusunan Laporan</span>
+                        <span>GitHub Pages</span>
+                        <span>Google Docs &amp; Sheets</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Projects -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Proyek</h2>
+            <div class="projects-grid">
+                <article class="project-card" data-project="kaliber">
+                    <div>
+                        <div class="project-meta">Program Pijak · Kalkulasi Kelayakan Ekstensi Beasiswa Cerdas</div>
+                        <h3>Kaliber — Kalkulasi Kelayakan Ekstensi Beasiswa Cerdas</h3>
+                        <p>
+                            Kaliber adalah Kalkulasi Kelayakan Ekstensi Beasiswa Cerdas yang dirancang agar pengecekan apakah mahasiswa berhak mendapatkan beasiswa atau perpanjangannya bisa dilakukan dengan cepat dan jelas.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="tags">
+                            <span>Program Pijak</span>
+                            <span>Beasiswa Cerdas</span>
+                            <span>Cek Kelayakan</span>
+                        </div>
+                        <button type="button" class="card-action open-modal" data-type="project" data-key="kaliber">Lihat Detail Proyek →</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 5. Experience -->
+        <section id="experience" class="section">
+            <h2 class="section-title">Pengalaman</h2>
+            <p class="section-note">Klik salah satu pengalaman untuk melihat detail perannya.</p>
+            <div class="timeline">
+                <div class="timeline-item current exp-clickable" data-type="experience" data-key="himaster" tabindex="0" role="button">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-top">
+                            <span class="timeline-date">2026 — 2027</span>
+                            <span class="badge-active">Aktif</span>
+                        </div>
+                        <h3>Bendahara — Himpunan Mahasiswa Ilmu Komputer (HIMASTER)</h3>
+                        <p class="timeline-org">Organisasi Kemahasiswaan</p>
+                        <p>
+                            Mencatat pemasukan dan pengeluaran kas serta menyusun laporan pertanggungjawaban keuangan untuk kebutuhan organisasi.
+                        </p>
+                        <span class="inline-link">Lihat detail pengalaman →</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item exp-clickable" data-type="experience" data-key="pijak" tabindex="0" role="button">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-top">
+                            <span class="timeline-date">2026</span>
+                        </div>
+                        <h3>Peserta Program Pijak</h3>
+                        <p class="timeline-org">Kolaborasi dengan IBM SkillsBuild</p>
+                        <p>
+                            Mengikuti program pembelajaran dan mengerjakan proyek Kaliber (Kalkulasi Kelayakan Ekstensi Beasiswa Cerdas).
+                        </p>
+                        <span class="inline-link">Lihat detail pengalaman →</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item exp-clickable" data-type="experience" data-key="kuliah" tabindex="0" role="button">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-top">
+                            <span class="timeline-date">2025 — Sekarang</span>
+                        </div>
+                        <h3>Mahasiswa Ilmu Komputer</h3>
+                        <p class="timeline-org">Universitas PGRI Wiranegara</p>
+                        <p>
+                            Menjalani perkuliahan dan tugas kelompok dengan fokus utama pada perancangan antarmuka dan kerja tim.
+                        </p>
+                        <span class="inline-link">Lihat detail pengalaman →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact -->
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title">Kontak</h2>
+            <p class="contact-desc">
+                Silakan hubungi saya melalui email atau LinkedIn.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:anggunpuspitaa519@gmail.com" class="btn btn-primary">anggunpuspitaa519@gmail.com</a>
+                <a href="https://www.linkedin.com/search/results/all/?keywords=anggun%20puspita" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin">LinkedIn — Anggun Puspita</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Detail Proyek & Pengalaman -->
+    <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-head">
+                <span class="project-meta" id="modalMeta"></span>
+                <button type="button" class="modal-close" id="closeModal" aria-label="Tutup modal">✕</button>
+            </div>
+            <h3 id="modalTitle"></h3>
+            <p id="modalSummary"></p>
+            <div class="modal-section">
+                <h4 id="modalListHeading">Ringkasan</h4>
+                <ul id="modalDeliverables"></ul>
+            </div>
+            <div class="modal-section">
+                <h4>Tag</h4>
+                <div class="tags" id="modalTags"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Anggun Puspita &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
